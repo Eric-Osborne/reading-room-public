@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eric-Osborne · Reading Room</title>
-<meta name="description" content="The public reading room of Eric-Osborne on GitHub: only the pages an owner has chosen to share. Members read everything in the private room.">
+<title>The reading room | A home set up for Eric Osborne by a friend (unofficial)</title>
+<meta name="author" content="drasticstatic">
+<meta name="publisher" content="drasticstatic">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The reading room of a home set up for Eric Osborne by a friend (unofficial)","url":"https://eric-osborne.github.io/reading-room-public/","author":{"@type":"Person","name":"drasticstatic","url":"https://github.com/drasticstatic"},"publisher":{"@type":"Person","name":"drasticstatic","url":"https://github.com/drasticstatic"},"about":{"@type":"Person","name":"Eric Osborne","url":"https://ericsosborne.com/","sameAs":["https://ericsosborne.com/"]}}</script>
+<meta name="description" content="Unofficial. The public window of a home on GitHub set up for Eric Osborne by a friend, drasticstatic, not by Eric Osborne. His own site is ericsosborne.com.">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="color-scheme" content="light dark">
 <style>
@@ -17,7 +20,8 @@
   body { margin:0; background:var(--bg); color:var(--ink); font: 17px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif; }
   main { max-width: 860px; margin: 0 auto; padding: 0 16px 48px; }
   .banner { display:block; width:100%; height:auto; border-radius: 0 0 14px 14px; }
-  h1 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: .01em; font-size: clamp(1.7rem, 5vw, 2.4rem); margin: 28px 0 4px; }
+  h1 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: .01em; font-size: clamp(1.4rem, 3.6vw, 1.8rem); margin: 28px 0 4px; }
+  .own { margin: 22px 0 0; font-size: clamp(2rem, 6.4vw, 3rem); font-weight: 800; line-height: 1.08; }
   .lede { color: var(--soft); margin: 0 0 22px; }
   .stripe { height: 6px; width: min(420px, 70%); border-radius: 3px; background: linear-gradient(90deg,#171642,#322a94,#4444b0,#a9b0f7); margin: 0 0 22px; }
   h2 { font-size: 1.15rem; margin: 30px 0 10px; display:flex; align-items:center; gap:.45em; }
@@ -35,12 +39,70 @@
   .muted { color: var(--soft); font-size: .92rem; }
   footer { margin-top: 40px; color: var(--soft); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 14px; }
   @media (prefers-reduced-motion: no-preference) { .card, ul.files li { transition: transform .15s ease; } .card:hover, ul.files li:hover { transform: translateY(-2px); } }
+  :root { --n-ground: var(--bg); --n-ink: var(--ink); --n-accent: var(--hot); --n-line: var(--hot); }
+  /* The notice: the same window, badge and banner as the front page (Eric-Osborne.github.io/src/components/Notice.tsx). Nothing in it moves. */
+  .notice-banner { padding: 1rem 1.25rem; border-bottom: 2px dashed var(--n-line); }
+  .notice-banner p { max-width: 48rem; margin: 0 auto; }
+  [data-notice="ready"] .notice-banner, .notice-badge { display: none; }
+  [data-notice="ready"] .notice-badge { display: block; position: sticky; top: 0; z-index: 45; padding: 0.375rem 1.25rem; background: var(--n-ground); }
+  .notice-badge button { padding: 0.25rem 0.75rem; border: 2px dashed var(--n-line); border-radius: 4px; background: none; color: var(--n-ink); font: inherit; font-size: 1rem; line-height: 1.4; text-align: left; cursor: pointer; }
+  .notice { width: min(40rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 0; border: 2px dashed var(--n-line); border-radius: 4px; background: var(--n-ground); color: var(--n-ink); overflow: auto; }
+  .notice::backdrop { background: rgb(23 22 66 / 0.88); }
+  html:has(.notice[open]) { overflow: hidden; }
+  .notice > div { display: grid; gap: 1.25rem; padding: clamp(1.25rem, 5vw, 2.25rem); }
+  .notice h2 { display: block; margin: 0; font-size: clamp(1.75rem, 5vw, 2.375rem); line-height: 1.08; text-wrap: balance; color: inherit; }
+  .notice h2:focus { outline: none; }
+  .notice p { margin: 0; }
+  .notice p + p { margin-top: 0.75rem; }
+  .notice-answers { display: grid; gap: 0.75rem; margin-top: 0.5rem; }
+  .notice-answers > * { min-height: 3rem; padding: 0.75rem 1.25rem; border-radius: 4px; font: inherit; text-align: center; cursor: pointer; }
+  .notice-answers .notice-go { background: var(--n-accent); color: var(--n-ground); font-size: 1.375rem; font-weight: 600; text-decoration: none; }
+  .notice-answers button { border: 1px solid var(--n-line); background: none; color: var(--n-accent); }
+  .notice :focus-visible, .notice-badge :focus-visible { outline: 3px solid var(--n-accent); outline-offset: 3px; }
+  #main:focus { outline: none; }
+  @media print { .notice, .notice-badge { display: none !important; } .notice-banner { display: block !important; } }
 </style>
 </head>
 <body>
+<div class="notice-banner"><p><strong>This is not Eric Osborne’s own site.</strong> It was made by a friend, Christopher (drasticstatic on GitHub), not by Eric Osborne. Eric Osborne has not been asked about it and has not agreed to anything. His own site, ericsosborne.com, is the real front door. <a href="https://ericsosborne.com/">Go to Eric Osborne’s own site</a></p></div>
+<dialog id="notice" class="notice" aria-labelledby="notice-title" aria-describedby="notice-words">
+  <div>
+    <h2 id="notice-title" tabindex="-1">This is not Eric Osborne’s own site</h2>
+    <div id="notice-words">
+      <p>It was made by a friend, Christopher (drasticstatic on GitHub), not by Eric Osborne.</p>
+      <p>Eric Osborne has not been asked about it and has not agreed to anything.</p>
+      <p>His own site, ericsosborne.com, is the real front door.</p>
+    </div>
+    <div class="notice-answers">
+      <a href="https://ericsosborne.com/" class="notice-go">Go to Eric Osborne’s own site</a>
+      <button type="button" data-notice-understood="">I understand, show me this page</button>
+    </div>
+  </div>
+</dialog>
+<script>(function(){
+var d=document.getElementById("notice"),root=document.documentElement,K="eric-osborne-home-notice",ok=false;
+if(!d||!d.showModal)return;
+root.setAttribute("data-notice","ready");
+try{ok=sessionStorage.getItem(K)==="understood"}catch(e){}
+function open(){if(d.open)return;d.setAttribute("closedby",ok?"closerequest":"none");d.showModal();d.querySelector("h2").focus()}
+d.addEventListener("cancel",function(e){if(!ok)e.preventDefault()});
+d.addEventListener("close",function(){if(!ok)open()});
+d.addEventListener("keydown",function(e){e.stopPropagation();
+if(e.key==="Escape"&&!ok){e.preventDefault();return}
+if(e.key!=="Tab")return;
+var f=d.querySelectorAll("a[href],button"),a=document.activeElement,last=f[f.length-1];
+if(e.shiftKey&&(a===f[0]||a===d.querySelector("h2"))){e.preventDefault();last.focus()}
+else if(!e.shiftKey&&a===last){e.preventDefault();f[0].focus()}});
+d.querySelector("[data-notice-understood]").addEventListener("click",function(){
+var first=!ok;ok=true;try{sessionStorage.setItem(K,"understood")}catch(e){}
+d.close();if(first){var m=document.getElementById("main");if(m)m.focus({preventScroll:true})}});
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-notice-open]");if(b)open()});
+if(!ok)open()})()</script>
+<div class="notice-badge"><button type="button" data-notice-open="" aria-haspopup="dialog">Unofficial: set up by a friend (Read the notice again)</button></div>
 <img class="banner" src="banner/banner.svg" alt="The reading room, for visitors: an open book drawn in lines, twelve firm indigo lines on the left page and the same twelve dotted on the right. One line is bright: this repository.">
-<main>
-  <h1>The reading room, for visitors</h1>
+<main id="main" tabindex="-1">
+  <p class="own"><a href="https://ericsosborne.com/">Go to Eric Osborne’s own site</a></p>
+  <h1>The reading room of a home set up for Eric Osborne by a friend</h1>
   <p class="lede">Only the pages an owner of this home has chosen to share. Everything else is read in the private room.</p>
   <p class="muted">Set up for Eric Osborne by a friend, Christopher (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub), before he was asked. One word from him changes it, hands it over or closes it. Nothing here speaks for Eric Osborne, for any church or for any publisher. The place to go is <a href="https://ericsosborne.com/">ericsosborne.com</a>.</p>
   <div class="stripe" aria-hidden="true"></div>
@@ -75,7 +137,7 @@
   <p class="muted">Every page starts in the private room. An owner lists it; a machine copies only the listed pages, after a tripwire that reads every file, including the words inside each PDF. Nobody edits this site by hand. The rule: a public page is never one that a machine or a person has not read.</p>
 
   <footer>
-    Eric-Osborne on GitHub · <a href="https://github.com/Eric-Osborne">profile</a> · <a href="https://github.com/Eric-Osborne/reading-room-public">this site's source</a><br>
+    Unofficial: a home set up for Eric Osborne by a friend · <a href="https://github.com/Eric-Osborne">profile</a> · <a href="https://github.com/Eric-Osborne/reading-room-public">this site's source</a><br>
     Code MIT, words CC BY-SA 4.0; Eric Osborne's name is outside both. Icons: Lucide (ISC). Kept by the drasticstatic lab.
   </footer>
 </main>
