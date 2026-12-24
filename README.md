@@ -5,7 +5,7 @@
 
 *Only the pages an owner of this home has chosen to share.*
 
-Set aside by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub). Nothing here is agreed, and nothing here speaks for Eric Osborne, for any church or for any publisher. The place to go is <https://ericsosborne.com/>.
+Set up for Eric Osborne by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), before he was asked. One word from him changes it, hands it over or closes it. Nothing here speaks for Eric Osborne, for any church or for any publisher. The place to go is <https://ericsosborne.com/>.
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-4444b0?style=flat-square)](https://eric-osborne.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-171642?style=flat-square)
