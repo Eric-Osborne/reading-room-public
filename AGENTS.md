@@ -10,6 +10,8 @@ A friend, Christopher W (`drasticstatic`), set this home up for Eric Osborne on 
 site and before he was asked. **He has not been asked about it and has not agreed to anything** (true on Dec 24, 2026).
 **One word from him changes it, hands it over or closes it.** Every helper here keeps to these, above anything else on this page:
 
+0. **It is public, and it says what it is first** (Christopher, Dec 24, 2026): unofficial, a friend's tribute, his to keep or gone on one word. The notice
+   is the first thing on every page and in every README.
 1. **It comes alongside; it is never a second site for him.** <https://ericsosborne.com/> is the front door, and the first and largest
    link on every page. Point to his pages; never copy them, and never do again here what his site already does.
 2. **Say whose work this is.** Every title and top heading says it is a home set up for him by a friend, never only his name. `UNOFFICIAL.md`,
@@ -25,6 +27,8 @@ site and before he was asked. **He has not been asked about it and has not agree
 7. **No guidance on any substance, sacrament, health or the law,** and no count of people or ceremonies, price, result or
    testimonial. What his pages tell of his own life is his to tell: point to the page, never retell it. No one in his family is named here.
 8. **No photograph of him, no logo of his, and no cover of the book** on any public page. A drawing stands in, and his own page has the pictures.
+   The top of the organization's own page on GitHub is the one exception: Christopher put Eric Osborne's name, picture, tagline and public links
+   there on Dec 24, 2026. It is Christopher's to change, never a helper's, and nothing in any repository copies it.
    The facing pages are a placeholder the lab drew, his to replace or refuse. His own speaking page writes "he".
 9. **Giving** is a page and a window that show only a way he publishes himself; until there is one, a kept place that says so. No
    booking row, and no handle, wallet, address or code from a helper. No email address or phone number in any file.

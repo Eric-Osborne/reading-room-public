@@ -1,6 +1,6 @@
 <!-- readme-standard: 2026-11-02 -->
 > [!IMPORTANT]
-> **Unofficial. This is not Eric Osborne's own account.** It was made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. He has not been asked about it and has not agreed to anything. His own site is the real front door: **<https://ericsosborne.com/>**. One word from him changes this home, hands it over or closes it. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+> **Unofficial. This is not Eric Osborne's own account.** It is a tribute, made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. He has not been asked about it and has not agreed to anything. His own site is the real front door: **<https://ericsosborne.com/>**. It is his to keep, or gone, on one word from him. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
 
 <img src="banner/banner.svg" alt="Eric-Osborne, the reading room, for visitors: threads grow from one point toward five others, in indigo." width="100%">
 
